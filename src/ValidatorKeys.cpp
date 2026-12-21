@@ -5,6 +5,7 @@
 #include <xrpl/json/json_reader.h>
 #include <xrpl/json/to_string.h>
 #include <xrpl/protocol/HashPrefix.h>
+#include <xrpl/protocol/STExchange.h>
 #include <xrpl/protocol/Sign.h>
 
 #include <boost/algorithm/clamp.hpp>

@@ -5,6 +5,7 @@
 #include <xrpl/basics/StringUtilities.h>
 #include <xrpl/basics/base64.h>
 #include <xrpl/protocol/HashPrefix.h>
+#include <xrpl/protocol/STExchange.h>
 #include <xrpl/protocol/Sign.h>
 
 namespace xrpl {

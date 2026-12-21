@@ -13,6 +13,8 @@
 #include <boost/preprocessor/stringize.hpp>
 #include <boost/program_options.hpp>
 
+#include <iostream>
+
 #ifdef BOOST_MSVC
 #include <Windows.h>
 #endif
