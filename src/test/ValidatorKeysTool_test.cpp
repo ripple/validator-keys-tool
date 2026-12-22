@@ -5,6 +5,9 @@
 
 #include <xrpl/protocol/SecretKey.h>
 
+#include <iostream>
+#include <sstream>
+
 namespace xrpl {
 
 namespace tests {
