@@ -112,7 +112,7 @@ public:
 
     /** Signs string with validator key
 
-    @papam data String to sign
+    @param data String to sign
 
     @return hex-encoded signature
     */
